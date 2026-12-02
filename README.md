@@ -2,7 +2,7 @@
 
 **Explainable occupational-health surveillance triage** (synthetic demo).
 
-Dashboard: `streamlit run app.py`
+Walkthrough video: [docs/MediTriage_Demo_Waqas_Ahmad.mp4](docs/MediTriage_Demo_Waqas_Ahmad.mp4) · Dashboard: `streamlit run app.py`
 
 A self-initiated prototype built for the **Brunel University London × Kinseed**
 KTP Associate – AI Software Developer role (MediWork). It shows the shape of

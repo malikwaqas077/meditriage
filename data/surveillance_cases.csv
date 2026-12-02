@@ -1,0 +1,241 @@
+case_id,site,role,days_overdue,prior_flags,symptom_score,exposure_risk,role_hazard,absence_days_90d,age_band,questionnaire_incomplete,notes,true_priority,latent_risk
+OH-1000,Site-7,warehouse,78,1,0.8585979199113825,0.6973680290593639,0.8,5,1,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.6555
+OH-1001,Site-5,retail,15,3,0.37079802423258124,0.9267649888486018,0.4,11,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5718
+OH-1002,Site-2,office,11,2,0.06381725610417532,0.8276311719925821,0.2,6,3,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.3693
+OH-1003,Site-4,office,107,2,0.19463870785196757,0.4667210037270342,0.2,19,2,1,Reports persistent cough after night shifts; no fever today.,urgent,0.7155
+OH-1004,Site-6,care,43,3,0.32582535813815194,0.3704597060348689,0.75,1,2,0,Anxiety about return-to-work after long absence; manager referral.,soon,0.5248
+OH-1005,Site-3,warehouse,27,2,0.43715191887233074,0.8326781960578374,0.8,16,3,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5958
+OH-1006,Site-7,office,101,1,0.2883281039302441,0.6824955039749755,0.2,15,1,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.5634
+OH-1007,Site-7,warehouse,79,1,0.7807290310219679,0.45891577553833995,0.8,17,3,1,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.7796
+OH-1008,Site-6,office,78,1,0.5652361064811888,0.7649988574160256,0.2,14,3,0,Reports persistent cough after night shifts; no fever today.,urgent,0.596
+OH-1009,Site-5,lab,3,1,0.2145846728195292,0.40852864372463615,0.9,10,4,0,Fatigue and poor sleep; night-shift rotation for 8 months.,routine,0.3695
+OH-1010,Site-3,care,110,1,0.6619165147268951,0.5570321523412783,0.75,12,4,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.7328
+OH-1011,Site-3,office,20,1,0.09004786077564175,0.7223593505964503,0.2,0,3,1,Anxiety about return-to-work after long absence; manager referral.,soon,0.3968
+OH-1012,Site-2,care,59,2,0.4461562755740307,0.3810212260964825,0.75,5,2,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.5456
+OH-1013,Site-3,office,14,1,0.908580690707607,0.6997071338107496,0.2,24,2,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5259
+OH-1014,Site-6,driver,94,1,0.272241561845159,0.0963909621534993,0.7,11,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5367
+OH-1015,Site-7,driver,69,2,0.8566142840923755,0.7585195298352101,0.7,4,2,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.6988
+OH-1016,Site-5,warehouse,11,2,0.08444432113988909,0.41580740217060963,0.8,19,1,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.4106
+OH-1017,Site-6,driver,12,0,0.1705929685368861,0.9251201183767972,0.7,14,4,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.3922
+OH-1018,Site-1,driver,18,3,0.48230343694290023,0.7827352272502862,0.7,1,1,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5384
+OH-1019,Site-2,office,68,2,0.2669756630918936,0.3315689973425522,0.2,11,3,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.4949
+OH-1020,Site-7,office,1,3,0.14024908899861077,0.5540361435390494,0.2,7,1,0,Reports persistent cough after night shifts; no fever today.,soon,0.3581
+OH-1021,Site-6,driver,87,3,0.10774094595589656,0.9160118451376079,0.7,19,4,1,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.8616
+OH-1022,Site-3,lab,37,3,0.8082514720643018,0.31713889282271535,0.9,5,4,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.6577
+OH-1023,Site-8,lab,112,0,0.04491061939232899,0.43509706000303794,0.9,4,4,0,Possible latex sensitivity; works in clinical support role.,urgent,0.522
+OH-1024,Site-8,care,26,3,0.5188583603864491,0.315929051830793,0.75,0,4,0,Anxiety about return-to-work after long absence; manager referral.,soon,0.5347
+OH-1025,Site-6,office,89,1,0.9368131505337792,0.24097057500568475,0.2,6,1,0,Reports persistent cough after night shifts; no fever today.,soon,0.5616
+OH-1026,Site-2,retail,44,2,0.8745620408374645,0.19643466571457324,0.4,7,2,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5329
+OH-1027,Site-4,care,17,3,0.22965602999885526,0.13182221778652103,0.75,0,1,1,No new symptoms; routine surveillance questionnaire complete.,soon,0.4898
+OH-1028,Site-6,care,91,2,0.19977565166005762,0.8041245261822627,0.75,0,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.6305
+OH-1029,Site-8,warehouse,36,0,0.6628642127635824,0.9556232570469699,0.8,12,3,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5454
+OH-1030,Site-5,lab,17,2,0.1058974037507533,0.14033959706391264,0.9,18,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,routine,0.4088
+OH-1031,Site-6,lab,96,1,0.7847634492521874,0.017836783976987736,0.9,11,3,0,Reports persistent cough after night shifts; no fever today.,soon,0.6438
+OH-1032,Site-2,office,40,2,0.6060158207000109,0.8677389537760112,0.2,18,3,0,Reports persistent cough after night shifts; no fever today.,urgent,0.6026
+OH-1033,Site-1,office,78,3,0.45389688207629975,0.24783956295135812,0.2,21,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.6316
+OH-1034,Site-1,care,105,0,0.5944336637564518,0.14617324419269828,0.75,4,4,0,Possible latex sensitivity; works in clinical support role.,soon,0.5535
+OH-1035,Site-5,warehouse,19,0,0.15361339519205863,0.11549006366535497,0.8,7,3,1,Reports persistent cough after night shifts; no fever today.,routine,0.356
+OH-1036,Site-1,retail,51,2,0.6807145267995064,0.39363045683202824,0.4,20,2,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5929
+OH-1037,Site-5,care,5,1,0.23674487110439602,0.24938757583221183,0.75,4,3,0,Hearing concerns near noisy plant; last audiometry overdue.,routine,0.3005
+OH-1038,Site-3,warehouse,111,2,0.10167190290371597,0.8334585537885597,0.8,2,1,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.6532
+OH-1039,Site-7,warehouse,108,0,0.8020258802735936,0.7794775407713289,0.8,24,3,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7708
+OH-1040,Site-5,retail,38,2,0.8575721441225576,0.46279936559351587,0.4,19,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.6028
+OH-1041,Site-4,driver,57,0,0.2325699405288737,0.367511810115128,0.7,10,3,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.4025
+OH-1042,Site-6,driver,28,1,0.9488579267153404,0.9163480195381779,0.7,21,2,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.6487
+OH-1043,Site-4,lab,78,0,0.5327222760657402,0.6329176292676207,0.9,20,1,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5926
+OH-1044,Site-6,lab,60,3,0.13210283730154393,0.6143797405419198,0.9,15,1,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.6257
+OH-1045,Site-6,warehouse,16,3,0.8008841760850967,0.5936820044663541,0.8,23,2,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.6813
+OH-1046,Site-3,warehouse,86,2,0.09504919756440122,0.6161657000241213,0.8,4,1,0,Reports persistent cough after night shifts; no fever today.,soon,0.5662
+OH-1047,Site-6,lab,62,2,0.7992447165120666,0.4921532155754291,0.9,19,1,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.7017
+OH-1048,Site-1,retail,86,0,0.6578632850405278,0.4186083007903795,0.4,23,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5946
+OH-1049,Site-7,office,91,2,0.364192017772054,0.3144399802042629,0.2,6,2,1,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.6354
+OH-1050,Site-4,lab,88,1,0.7296857086773779,0.5529930652528999,0.9,23,4,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.754
+OH-1051,Site-6,office,118,0,0.9511946600038411,0.11847857721704136,0.2,17,2,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.6135
+OH-1052,Site-5,office,3,2,0.012302685888602838,0.45431796184174655,0.2,18,4,0,Possible latex sensitivity; works in clinical support role.,routine,0.3439
+OH-1053,Site-1,office,36,2,0.7812940354315159,0.1105884109961105,0.2,22,2,0,Possible latex sensitivity; works in clinical support role.,soon,0.5178
+OH-1054,Site-7,retail,5,0,0.9991047304742386,0.6656847361065369,0.4,3,3,1,No new symptoms; routine surveillance questionnaire complete.,soon,0.5094
+OH-1055,Site-2,care,28,1,0.7767679406922186,0.19820422721289788,0.75,3,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.428
+OH-1056,Site-1,warehouse,18,0,0.6059251776477277,0.8014818108594153,0.8,24,1,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.4899
+OH-1057,Site-8,warehouse,111,0,0.6981207839786372,0.8379802186553831,0.8,19,2,0,Reports persistent cough after night shifts; no fever today.,urgent,0.7337
+OH-1058,Site-6,lab,10,3,0.15521299244109088,0.7346210919351616,0.9,1,1,0,Reports persistent cough after night shifts; no fever today.,soon,0.4702
+OH-1059,Site-6,retail,73,2,0.6163089699275328,0.042350551580167095,0.4,1,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.4926
+OH-1060,Site-1,office,92,0,0.9800271795541925,0.4585606424584898,0.2,13,4,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.6157
+OH-1061,Site-2,lab,113,2,0.5780172158075422,0.6997759445890661,0.9,7,2,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7778
+OH-1062,Site-5,office,82,1,0.4741687294826181,0.11921752619774462,0.2,24,1,0,Reports persistent cough after night shifts; no fever today.,soon,0.5057
+OH-1063,Site-7,driver,73,1,0.41181089658557024,0.4087831094286971,0.7,15,4,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.5761
+OH-1064,Site-1,care,35,1,0.4741326750901703,0.22559286820421098,0.75,2,3,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.4097
+OH-1065,Site-5,retail,78,2,0.7874322219859539,0.5491443835996794,0.4,7,1,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.639
+OH-1066,Site-5,care,96,2,0.8864028867237077,0.9210571972951916,0.75,21,3,0,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.8816
+OH-1067,Site-5,retail,100,1,0.11585672433526839,0.0720591470729437,0.4,12,4,1,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.5844
+OH-1068,Site-3,lab,58,0,0.31389336980198923,0.7426925667250857,0.9,22,1,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.5245
+OH-1069,Site-6,care,18,0,0.11967255586489434,0.3649193610782525,0.75,15,3,0,Possible latex sensitivity; works in clinical support role.,routine,0.3102
+OH-1070,Site-3,office,92,2,0.7054063654840127,0.38784169516364975,0.2,23,3,1,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7976
+OH-1071,Site-4,driver,19,2,0.8363042905502379,0.9891330026836055,0.7,4,4,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.6321
+OH-1072,Site-2,lab,60,1,0.3925727158419199,0.08004928364618502,0.9,20,4,0,Anxiety about return-to-work after long absence; manager referral.,soon,0.5352
+OH-1073,Site-3,office,21,0,0.04464908897427888,0.23285228494370624,0.2,22,1,0,Mild dermatitis on hands; uses gloves inconsistently.,routine,0.2197
+OH-1074,Site-4,retail,1,0,0.24366745405571355,0.8435883847625412,0.4,21,3,0,Anxiety about return-to-work after long absence; manager referral.,routine,0.3472
+OH-1075,Site-5,retail,6,2,0.5395274352616787,0.338456483297326,0.4,9,4,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.4273
+OH-1076,Site-7,retail,44,2,0.9095522438713499,0.5871239405369806,0.4,3,4,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.6075
+OH-1077,Site-5,office,12,0,0.9173376725516761,0.6308322403647424,0.2,9,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.3924
+OH-1078,Site-1,driver,72,3,0.4482073282568715,0.30753507242078615,0.7,3,3,1,Anxiety about return-to-work after long absence; manager referral.,urgent,0.7253
+OH-1079,Site-5,driver,76,2,0.620357709658044,0.4775058736277328,0.7,24,4,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.7315
+OH-1080,Site-8,driver,74,3,0.8668014382619265,0.11410407118363719,0.7,12,3,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7209
+OH-1081,Site-4,lab,116,0,0.28822824548790527,0.7337534974379162,0.9,24,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.7053
+OH-1082,Site-1,driver,60,3,0.4896997418169059,0.9855401694949262,0.7,21,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.7654
+OH-1083,Site-6,office,10,0,0.8020597869857242,0.9247016672198887,0.2,13,2,1,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.5246
+OH-1084,Site-1,care,44,0,0.6753056286674841,0.7132581963116982,0.75,16,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5536
+OH-1085,Site-4,retail,5,3,0.6218977733752458,0.8581253046248232,0.4,5,2,0,Reports persistent cough after night shifts; no fever today.,soon,0.5383
+OH-1086,Site-1,lab,91,1,0.8956348813836968,0.6716128088558587,0.9,6,1,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.7068
+OH-1087,Site-8,office,35,2,0.3969400677478341,0.274825050755067,0.2,14,3,0,Possible latex sensitivity; works in clinical support role.,soon,0.4437
+OH-1088,Site-3,retail,53,2,0.8074316059762817,0.9987433700667648,0.4,15,2,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.6939
+OH-1089,Site-2,warehouse,119,3,0.5952128404133717,0.392369092921794,0.8,17,2,0,Possible latex sensitivity; works in clinical support role.,urgent,0.8378
+OH-1090,Site-3,warehouse,9,0,0.20197903768878156,0.017668780999912204,0.8,7,2,0,Possible latex sensitivity; works in clinical support role.,routine,0.214
+OH-1091,Site-8,office,115,3,0.5408566369449512,0.28454087511182524,0.2,18,2,0,Possible latex sensitivity; works in clinical support role.,soon,0.733
+OH-1092,Site-8,care,36,2,0.7423179494179767,0.5907447941637661,0.75,15,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.6326
+OH-1093,Site-2,driver,18,1,0.2832469332501141,0.5614893944143846,0.7,21,2,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.4379
+OH-1094,Site-4,care,113,3,0.6745974769790241,0.8146384431178827,0.75,16,4,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.9173
+OH-1095,Site-3,driver,12,1,0.955349428187811,0.5127320643001113,0.7,16,4,1,Anxiety about return-to-work after long absence; manager referral.,soon,0.6553
+OH-1096,Site-1,retail,35,0,0.24606661150493847,0.06553043391838242,0.4,24,2,0,Fatigue and poor sleep; night-shift rotation for 8 months.,routine,0.3136
+OH-1097,Site-7,driver,13,2,0.06052845082653613,0.6981897256099134,0.7,9,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.4136
+OH-1098,Site-4,driver,18,0,0.11207037099869754,0.8627645637408781,0.7,4,1,0,Mild dermatitis on hands; uses gloves inconsistently.,routine,0.3083
+OH-1099,Site-4,office,51,2,0.8412037062149564,0.26034854341525004,0.2,19,1,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5645
+OH-1100,Site-6,care,40,0,0.33073574205486667,0.9303846175891505,0.75,12,1,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.454
+OH-1101,Site-5,retail,5,1,0.9188231935306829,0.009259781821123414,0.4,3,4,1,Occasional lower-back pain after lifting; wants physiotherapy advice.,routine,0.4674
+OH-1102,Site-5,retail,57,0,0.5692120504306768,0.5901953827661262,0.4,17,4,1,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.6077
+OH-1103,Site-4,care,19,3,0.8554915417905857,0.2542634837541573,0.75,19,1,0,Possible latex sensitivity; works in clinical support role.,urgent,0.6142
+OH-1104,Site-8,care,9,1,0.8131593458201128,0.31839911782845964,0.75,13,4,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.4844
+OH-1105,Site-6,driver,38,3,0.029834770099697483,0.3464786554071809,0.7,1,2,1,Reports persistent cough after night shifts; no fever today.,soon,0.5438
+OH-1106,Site-6,care,36,2,0.31715317112997876,0.8900194571176955,0.75,3,3,1,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.6444
+OH-1107,Site-1,warehouse,20,3,0.9917744759287107,0.004007604733339498,0.8,12,4,0,Reports persistent cough after night shifts; no fever today.,urgent,0.6218
+OH-1108,Site-2,office,68,3,0.8803803001276922,0.5362004131113752,0.2,4,3,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.6802
+OH-1109,Site-2,warehouse,35,1,0.8362451768426012,0.018160543914364058,0.8,16,1,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.488
+OH-1110,Site-3,care,74,2,0.5535408400896115,0.3961665000592489,0.75,18,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.6705
+OH-1111,Site-6,lab,118,0,0.5145830518855309,0.012469877941213237,0.9,10,1,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.5537
+OH-1112,Site-1,care,92,3,0.39500724004055643,0.6825815982092204,0.75,11,1,0,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.7328
+OH-1113,Site-8,driver,103,3,0.2121474075233014,0.4698008881748279,0.7,22,4,0,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7667
+OH-1114,Site-5,office,10,2,0.7311359766527954,0.7829601300260849,0.2,23,3,1,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.6616
+OH-1115,Site-7,care,95,2,0.2043973670814292,0.7436003651076519,0.75,2,2,0,Reports persistent cough after night shifts; no fever today.,urgent,0.6276
+OH-1116,Site-6,retail,111,3,0.39462988815008226,0.31913248859966603,0.4,8,3,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.6956
+OH-1117,Site-5,office,112,2,0.19674218075063132,0.3772059828830039,0.2,11,2,1,Anxiety about return-to-work after long absence; manager referral.,urgent,0.6827
+OH-1118,Site-6,driver,5,1,0.9548983918558076,0.24359674535860742,0.7,4,1,0,Hearing concerns near noisy plant; last audiometry overdue.,routine,0.4122
+OH-1119,Site-4,care,24,3,0.5220123013665123,0.46841664124677096,0.75,4,2,1,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.6443
+OH-1120,Site-8,warehouse,29,2,0.4955065566286184,0.11069207402961612,0.8,5,2,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.4476
+OH-1121,Site-7,retail,108,0,0.9823666831045325,0.9529991327679814,0.4,24,3,1,Reports persistent cough after night shifts; no fever today.,urgent,0.8849
+OH-1122,Site-5,driver,51,0,0.8457969578021425,0.6167561790773091,0.7,10,3,1,Reports persistent cough after night shifts; no fever today.,urgent,0.6478
+OH-1123,Site-1,driver,102,1,0.7351294275196334,0.29603286291002573,0.7,14,4,0,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.6908
+OH-1124,Site-7,warehouse,5,0,0.941538856738099,0.1206553374436864,0.8,5,4,1,Anxiety about return-to-work after long absence; manager referral.,soon,0.4846
+OH-1125,Site-5,driver,21,2,0.4498592999441262,0.24525897302320965,0.7,10,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.4721
+OH-1126,Site-5,lab,86,0,0.24479650155014543,0.16125406285192412,0.9,0,4,0,Reports persistent cough after night shifts; no fever today.,soon,0.4414
+OH-1127,Site-3,retail,58,1,0.5365680135770893,0.43456308469769034,0.4,13,2,1,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.5993
+OH-1128,Site-4,warehouse,100,3,0.16357687771010998,0.5544165520399336,0.8,23,1,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.7408
+OH-1129,Site-2,warehouse,110,0,0.6081292119145916,0.465014131989273,0.8,8,4,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.6383
+OH-1130,Site-8,care,17,3,0.7416146327315153,0.46875929701395247,0.75,20,1,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.6227
+OH-1131,Site-8,office,41,0,0.6227087449882082,0.7508385847448596,0.2,19,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.4749
+OH-1132,Site-4,lab,34,2,0.002308772586742003,0.993368498411178,0.9,7,2,1,Anxiety about return-to-work after long absence; manager referral.,soon,0.6136
+OH-1133,Site-4,office,18,3,0.39292739157023326,0.9218524501549951,0.2,15,3,0,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.5624
+OH-1134,Site-6,driver,78,2,0.4727839727589982,0.9500610946244371,0.7,13,2,1,Reports persistent cough after night shifts; no fever today.,urgent,0.8087
+OH-1135,Site-5,retail,4,3,0.8924876896873263,0.7496186189228675,0.4,11,2,0,Possible latex sensitivity; works in clinical support role.,soon,0.5977
+OH-1136,Site-3,driver,43,3,0.3663354885565363,0.7385107126866286,0.7,9,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.6142
+OH-1137,Site-6,retail,108,1,0.6470717981433252,0.3423624333000541,0.4,10,3,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.6303
+OH-1138,Site-1,retail,38,2,0.6555177383430523,0.6629097142100953,0.4,7,1,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.5319
+OH-1139,Site-8,driver,103,3,0.6678491588479863,0.12936280345827444,0.7,6,4,1,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.8428
+OH-1140,Site-6,driver,109,3,0.20252240792418597,0.5420790349507192,0.7,13,3,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.7418
+OH-1141,Site-3,lab,75,0,0.9761283906917078,0.39967613516363687,0.9,8,2,1,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7035
+OH-1142,Site-8,retail,115,2,0.44394288639597634,0.9359374994357259,0.4,21,4,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.8123
+OH-1143,Site-4,lab,75,3,0.24420500076588825,0.9126718352555361,0.9,8,4,0,Possible latex sensitivity; works in clinical support role.,urgent,0.7391
+OH-1144,Site-6,warehouse,119,3,0.7625900919626407,0.4806076309423065,0.8,15,2,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.8765
+OH-1145,Site-3,lab,30,1,0.4099823882250432,0.2188566087946322,0.9,14,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.4497
+OH-1146,Site-1,office,4,1,0.7975108356807525,0.8391738662343244,0.2,5,1,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.4117
+OH-1147,Site-4,warehouse,119,1,0.15396358257762643,0.4228003325467935,0.8,4,2,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.5821
+OH-1148,Site-1,lab,112,0,0.7907379738959939,0.27063215227086046,0.9,11,4,0,Anxiety about return-to-work after long absence; manager referral.,soon,0.6745
+OH-1149,Site-5,warehouse,21,0,0.55218492855933,0.5007661490802783,0.8,10,2,0,No new symptoms; routine surveillance questionnaire complete.,routine,0.3979
+OH-1150,Site-8,warehouse,3,2,0.09519908696086399,0.7278432989687184,0.8,2,4,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.4095
+OH-1151,Site-2,office,6,1,0.3533376950684678,0.7874638746315022,0.2,16,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.389
+OH-1152,Site-3,office,28,2,0.801389433842723,0.49125744639136615,0.2,5,4,1,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.6164
+OH-1153,Site-3,care,18,1,0.06751848018741502,0.05280710140011036,0.75,13,1,0,Reports persistent cough after night shifts; no fever today.,routine,0.2799
+OH-1154,Site-1,warehouse,40,2,0.8231273174161865,0.16800084857787112,0.8,0,1,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5161
+OH-1155,Site-4,retail,98,0,0.3944815179387544,0.7377975561063729,0.4,2,3,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5226
+OH-1156,Site-7,lab,85,1,0.3679043402218176,0.21918921647863232,0.9,15,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.5547
+OH-1157,Site-3,warehouse,21,0,0.8231076228068998,0.3985066234742124,0.8,4,3,1,Possible latex sensitivity; works in clinical support role.,soon,0.5252
+OH-1158,Site-4,driver,110,1,0.8750841990540823,0.9755956458283996,0.7,23,4,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.8762
+OH-1159,Site-8,driver,34,1,0.5664206508096447,0.5509087684904029,0.7,18,2,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.52
+OH-1160,Site-1,lab,111,2,0.4861920756222755,0.2601846553429914,0.9,7,2,0,Reports persistent cough after night shifts; no fever today.,urgent,0.6886
+OH-1161,Site-2,retail,46,3,0.5219184707692535,0.314749618564381,0.4,6,2,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.541
+OH-1162,Site-1,office,1,0,0.894511497718781,0.6462907632285592,0.2,19,1,0,Reports persistent cough after night shifts; no fever today.,soon,0.3908
+OH-1163,Site-7,office,112,1,0.21517827462871852,0.5857713251547224,0.2,1,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.5177
+OH-1164,Site-1,care,49,0,0.42273403427206224,0.17613829917307988,0.75,1,1,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,routine,0.3372
+OH-1165,Site-2,driver,6,2,0.26480717732157966,0.6104850673417885,0.7,8,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,routine,0.4202
+OH-1166,Site-1,retail,90,0,0.11532643811098797,0.619569256310312,0.4,10,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.4365
+OH-1167,Site-6,retail,63,0,0.04417510294416127,0.40126496418611335,0.4,24,1,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.3795
+OH-1168,Site-7,care,110,0,0.9786341439004389,0.4986395468763152,0.75,13,2,0,Possible latex sensitivity; works in clinical support role.,urgent,0.7064
+OH-1169,Site-7,office,70,1,0.3210856264118549,0.19320832244513053,0.2,3,4,0,Reports persistent cough after night shifts; no fever today.,routine,0.4103
+OH-1170,Site-3,lab,80,1,0.43151900368735463,0.6331491821447094,0.9,9,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.6308
+OH-1171,Site-3,office,54,3,0.46181791144974826,0.6587534098167009,0.2,14,2,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.6082
+OH-1172,Site-4,warehouse,63,0,0.16606263241397312,0.7231138021453861,0.8,24,2,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.5127
+OH-1173,Site-5,lab,30,2,0.9275048596250496,0.5973945290738407,0.9,20,1,1,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7689
+OH-1174,Site-4,care,12,3,0.5789775247502426,0.0046187988433276095,0.75,15,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.4883
+OH-1175,Site-3,lab,89,0,0.4964174824393083,0.46575744035725497,0.9,21,2,0,Reports persistent cough after night shifts; no fever today.,soon,0.6037
+OH-1176,Site-8,care,118,1,0.5650779106307056,0.2703417881993275,0.75,16,1,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.6685
+OH-1177,Site-2,office,115,0,0.8556421217024035,0.18760929276503358,0.2,24,4,0,Hearing concerns near noisy plant; last audiometry overdue.,soon,0.6504
+OH-1178,Site-7,office,60,1,0.5643926803591786,0.9821442963178444,0.2,18,3,0,Possible latex sensitivity; works in clinical support role.,soon,0.6004
+OH-1179,Site-2,office,14,3,0.8377168581870411,0.28439713457340887,0.2,19,3,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5619
+OH-1180,Site-5,care,60,1,0.6901267695784598,0.16339170014945448,0.75,15,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.5567
+OH-1181,Site-5,lab,55,3,0.2143264028549866,0.1396236541791207,0.9,13,3,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.5758
+OH-1182,Site-8,lab,23,1,0.808969602506749,0.9744171231088467,0.9,6,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.5687
+OH-1183,Site-3,care,51,0,0.03589888600735891,0.5346007512892753,0.75,10,2,0,Possible latex sensitivity; works in clinical support role.,soon,0.367
+OH-1184,Site-6,driver,65,1,0.9029891534061367,0.045114745709278536,0.7,7,4,0,Possible latex sensitivity; works in clinical support role.,urgent,0.5683
+OH-1185,Site-1,warehouse,100,3,0.5348981529758705,0.9157448578787095,0.8,3,4,0,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.8268
+OH-1186,Site-1,care,20,3,0.3106541850810828,0.18936349167285382,0.75,12,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.4824
+OH-1187,Site-2,warehouse,84,2,0.9758975403678963,0.8421546555168719,0.8,20,2,1,Possible latex sensitivity; works in clinical support role.,urgent,0.9478
+OH-1188,Site-5,driver,46,2,0.8989215763205136,0.9718038186467113,0.7,10,3,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.7195
+OH-1189,Site-3,office,43,0,0.08975323525119527,0.07743608526043821,0.2,9,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,routine,0.2322
+OH-1190,Site-5,care,10,0,0.15752334131747947,0.20581979301300757,0.75,7,4,0,Anxiety about return-to-work after long absence; manager referral.,routine,0.2548
+OH-1191,Site-7,lab,117,0,0.04911764375004013,0.1536018325377585,0.9,5,4,0,Reports persistent cough after night shifts; no fever today.,soon,0.4969
+OH-1192,Site-8,office,31,2,0.6259895566990807,0.2018672516095411,0.2,12,4,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.4733
+OH-1193,Site-2,care,41,0,0.22592895791678247,0.4378415656758372,0.75,2,3,0,Possible latex sensitivity; works in clinical support role.,routine,0.3466
+OH-1194,Site-5,warehouse,50,0,0.3207341189534516,0.6531918850228187,0.8,4,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.4338
+OH-1195,Site-8,driver,20,2,0.1879035790364767,0.10731236283252044,0.7,23,3,0,Anxiety about return-to-work after long absence; manager referral.,soon,0.4361
+OH-1196,Site-4,care,33,3,0.48628061267058187,0.477946580739831,0.75,23,2,1,No new symptoms; routine surveillance questionnaire complete.,urgent,0.7366
+OH-1197,Site-6,lab,76,2,0.9813871012530017,0.4690050790126722,0.9,1,2,0,Possible latex sensitivity; works in clinical support role.,urgent,0.7094
+OH-1198,Site-7,retail,86,2,0.7817570475739452,0.4281698635088733,0.4,11,3,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.6803
+OH-1199,Site-4,lab,79,3,0.960586962506625,0.3709123215416692,0.9,16,3,0,Anxiety about return-to-work after long absence; manager referral.,urgent,0.8304
+OH-1200,Site-6,warehouse,58,1,0.21549514181270046,0.7452038427810108,0.8,8,1,0,Mild dermatitis on hands; uses gloves inconsistently.,routine,0.4972
+OH-1201,Site-2,lab,107,2,0.11072425860055435,0.9560466595226291,0.9,6,4,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.7291
+OH-1202,Site-5,driver,22,3,0.7605460227298669,0.7081575538426351,0.7,20,1,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.6686
+OH-1203,Site-4,office,32,0,0.12727619832903925,0.5502396919082576,0.2,7,4,1,No new symptoms; routine surveillance questionnaire complete.,routine,0.3882
+OH-1204,Site-7,driver,69,2,0.8150730962187541,0.44824063317060703,0.7,10,4,0,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.6929
+OH-1205,Site-2,office,56,1,0.2409271164143122,0.7517807092307816,0.2,9,1,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.4303
+OH-1206,Site-4,warehouse,84,1,0.3692728413409686,0.23599726262055265,0.8,13,4,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5726
+OH-1207,Site-1,office,104,2,0.6135164847298321,0.8897794665398687,0.2,24,4,0,Possible latex sensitivity; works in clinical support role.,urgent,0.8004
+OH-1208,Site-1,retail,85,0,0.4772006332829246,0.49431453353461774,0.4,12,2,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.4984
+OH-1209,Site-8,lab,13,2,0.7930049789596304,0.8478368672236546,0.9,5,4,0,Possible latex sensitivity; works in clinical support role.,soon,0.6156
+OH-1210,Site-3,warehouse,15,1,0.26808510482055103,0.6062993981927156,0.8,15,4,0,Possible latex sensitivity; works in clinical support role.,soon,0.4472
+OH-1211,Site-2,lab,20,0,0.05794534453812994,0.9492935230092574,0.9,4,4,0,Anxiety about return-to-work after long absence; manager referral.,routine,0.3769
+OH-1212,Site-2,retail,88,0,0.8119882015105448,0.26471171061953735,0.4,23,4,1,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.7072
+OH-1213,Site-4,retail,28,3,0.9645188861392017,0.2645976053461583,0.4,6,1,0,Anxiety about return-to-work after long absence; manager referral.,soon,0.5655
+OH-1214,Site-7,retail,72,3,0.37831801422378564,0.8351257910807337,0.4,21,1,1,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.8014
+OH-1215,Site-8,lab,4,0,0.5189146424870842,0.8099407364448706,0.9,5,4,0,Reports persistent cough after night shifts; no fever today.,routine,0.4131
+OH-1216,Site-3,warehouse,28,0,0.19549582739658733,0.41004878691499425,0.8,10,2,0,Hearing concerns near noisy plant; last audiometry overdue.,routine,0.3301
+OH-1217,Site-2,lab,117,0,0.4033544032491283,0.9233469677258123,0.9,10,1,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.6657
+OH-1218,Site-1,care,49,1,0.20056247132155403,0.18537527280248567,0.75,10,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.4027
+OH-1219,Site-5,retail,96,2,0.27413439368860837,0.2547283501174674,0.4,6,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,soon,0.5447
+OH-1220,Site-2,care,48,3,0.39919530265779046,0.03511681110966658,0.75,2,1,0,Anxiety about return-to-work after long absence; manager referral.,soon,0.4929
+OH-1221,Site-4,retail,110,2,0.8483807540610809,0.22766114679921412,0.4,21,3,0,Reports persistent cough after night shifts; no fever today.,urgent,0.7622
+OH-1222,Site-5,warehouse,64,3,0.12829325851112017,0.7808383545190479,0.8,3,4,0,Possible latex sensitivity; works in clinical support role.,urgent,0.6372
+OH-1223,Site-2,office,63,3,0.8205059438586041,0.749352861699006,0.2,18,3,1,Mild dermatitis on hands; uses gloves inconsistently.,urgent,0.844
+OH-1224,Site-5,driver,80,2,0.5826443493145376,0.39510183754789086,0.7,20,4,0,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.7053
+OH-1225,Site-3,driver,81,1,0.18853023387416024,0.7952322585827095,0.7,13,2,0,Possible latex sensitivity; works in clinical support role.,soon,0.576
+OH-1226,Site-8,warehouse,47,1,0.6382235529263369,0.47393273763807797,0.8,1,4,1,Hearing concerns near noisy plant; last audiometry overdue.,urgent,0.6236
+OH-1227,Site-1,office,34,2,0.3827831627802557,0.9799785398901583,0.2,19,2,0,Possible latex sensitivity; works in clinical support role.,soon,0.5517
+OH-1228,Site-3,driver,28,2,0.658480768393292,0.829595409085705,0.7,23,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.6331
+OH-1229,Site-5,retail,59,1,0.3482758834614562,0.8651002319106483,0.4,1,4,0,Reports persistent cough after night shifts; no fever today.,soon,0.5056
+OH-1230,Site-1,care,43,2,0.25761261618203646,0.8666088321536725,0.75,5,3,0,Mild dermatitis on hands; uses gloves inconsistently.,soon,0.5541
+OH-1231,Site-4,driver,93,3,0.23074630526721696,0.027182133497585026,0.7,6,2,0,Possible latex sensitivity; works in clinical support role.,soon,0.5906
+OH-1232,Site-6,office,111,2,0.47613382109041036,0.44953224112352086,0.2,1,3,0,Reports persistent cough after night shifts; no fever today.,soon,0.6195
+OH-1233,Site-1,care,41,3,0.14102729995001462,0.972346247933598,0.75,14,1,0,Possible latex sensitivity; works in clinical support role.,soon,0.6128
+OH-1234,Site-2,retail,34,0,0.09000139104508986,0.12011063010138434,0.4,9,1,0,Reports persistent cough after night shifts; no fever today.,routine,0.2156
+OH-1235,Site-5,warehouse,99,2,0.7744172045693324,0.630912007772655,0.8,14,2,0,Possible latex sensitivity; works in clinical support role.,urgent,0.7885
+OH-1236,Site-6,care,49,1,0.3460638229047347,0.4676524524502125,0.75,1,1,0,Fatigue and poor sleep; night-shift rotation for 8 months.,soon,0.4256
+OH-1237,Site-7,driver,29,3,0.33020129559773137,0.6860498695059002,0.7,21,3,1,Fatigue and poor sleep; night-shift rotation for 8 months.,urgent,0.7253
+OH-1238,Site-3,driver,90,0,0.6889014524529722,0.9097966227332338,0.7,2,2,0,Occasional lower-back pain after lifting; wants physiotherapy advice.,urgent,0.6112
+OH-1239,Site-3,driver,74,1,0.6235463696427459,0.1350797922175241,0.7,15,2,0,No new symptoms; routine surveillance questionnaire complete.,soon,0.5549
